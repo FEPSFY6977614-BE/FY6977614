@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<!-- ENG0018 Lab H3 - practice exercises (LO 3.1 and 3.2)                   -->
+<!-- Upload to your repo as practice.html and visit                         -->
+<!-- https://<your-username>.github.io/<your-repo>/practice.html            -->
+<html>
+<head>
+  <title>Lab H3 practice</title>
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <style>
+    body { font-family: arial, sans-serif; margin-left: 50px; }
+    .chart { width: 700px; height: 400px; }
+  </style>
+</head>
+<body>
+
+  <!-- ========== LO 3.1 Example: change button colour ========== -->
+  <h2>LO 3.1 Example: random button colour</h2>
+  <button id="colorButton">Click me to change colour</button>
+
+  <!-- ========== LO 3.1 Consolidation task 1: input + alert ========== -->
+  <h2>LO 3.1 Task 1: show input in an alert</h2>
+  <input type="text" id="userInput" placeholder="Type something">
+  <button id="alertButton">Show alert</button>
+
+  <!-- ========== LO 3.1 Consolidation task 2: random number 1-10 ========== -->
+  <h2>LO 3.1 Task 2: random number 1 to 10</h2>
+  <button id="randomButton">Generate number</button>
+  <p id="randomText">Click the button to get a number.</p>
+
+  <script>
+    // Example: random colour on click
+    var button = document.getElementById("colorButton");
+    function changeColor() {
+      // padStart makes sure we always get 6 hex digits
+      var randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16).padStart(6, "0");
+      button.style.backgroundColor = randomColor;
+    }
+    button.addEventListener("click", changeColor);
+
+    // Task 1: read the text box and show it in an alert
+    document.getElementById("alertButton").addEventListener("click", function () {
+      var text = document.getElementById("userInput").value;
+      alert("You entered: " + text);
+    });
+
+    // Task 2: random whole number from 1 to 10
+    document.getElementById("randomButton").addEventListener("click", function () {
+      var n = Math.floor(Math.random() * 10) + 1;
+      document.getElementById("randomText").innerText = "Your random number is: " + n;
+    });
+  </script>
+
+  <hr>
+
+  <!-- ========== LO 3.2 Charts ========== -->
+  <h2>LO 3.2 Example: pie chart</h2>
+  <div id="pie_div" class="chart"></div>
+
+  <h2>LO 3.2 Example: scatter chart</h2>
+  <div id="scatter_div" class="chart"></div>
+
+  <h2>LO 3.2 Task 1: bar chart, city population 2023</h2>
+  <div id="bar_div" class="chart"></div>
+
+  <h2>LO 3.2 Task 2: line chart, population trend 2013-2023</h2>
+  <div id="line_div" class="chart"></div>
+
+  <h2>LO 3.2 Task 3: column chart, monthly sales 2023</h2>
+  <div id="column_div" class="chart"></div>
+
+  <script type="text/javascript">
+    google.charts.load('current', { 'packages': ['corechart'] });
+    google.charts.setOnLoadCallback(drawAllCharts);
+
+    function drawAllCharts() {
+      drawPie();
+      drawScatter();
+      drawBar();
+      drawLine();
+      drawColumn();
+    }
+
+    // Example: pie chart
+    function drawPie() {
+      var data = google.visualization.arrayToDataTable([
+        ['Task', 'Hours per Day'],
+        ['Work', 8],
+        ['Sleep', 8],
+        ['Eat', 2],
+        ['Study', 4],
+        ['Exercise', 2]
+      ]);
+      var options = { title: 'My Daily Activities' };
+      new google.visualization.PieChart(document.getElementById('pie_div')).draw(data, options);
+    }
+
+    // Example: scatter chart
+    function drawScatter() {
+      var data = new google.visualization.DataTable();
+      data.addColumn('number', 'Age');
+      data.addColumn('number', 'Salary');
+      data.addRows([
+        [25, 40000], [30, 50000], [35, 60000],
+        [40, 75000], [45, 80000], [50, 90000]
+      ]);
+      var options = {
+        title: 'Age vs. Salary',
+        hAxis: { title: 'Age' },
+        vAxis: { title: 'Salary' },
+        legend: 'none'
+      };
+      new google.visualization.ScatterChart(document.getElementById('scatter_div')).draw(data, options);
+    }
+
+    // Task 1: bar chart (horizontal bars) with title, axis labels and bar colour
+    function drawBar() {
+      var data = google.visualization.arrayToDataTable([
+        ['City', 'Population (2023)'],
+        ['London', 9648000],
+        ['Birmingham', 1153900],
+        ['Edinburgh', 554000]
+      ]);
+      var options = {
+        title: 'Population of UK Cities in 2023',
+        hAxis: { title: 'Population', format: 'short' },
+        vAxis: { title: 'City' },
+        colors: ['#1b9e77'],
+        legend: 'none'
+      };
+      new google.visualization.BarChart(document.getElementById('bar_div')).draw(data, options);
+    }
+
+    // Task 2: line chart, one line per city
+    function drawLine() {
+      var data = google.visualization.arrayToDataTable([
+        ['Year', 'London', 'Birmingham', 'Edinburgh'],
+        ['2013', 8414000, 1092200, 495000],
+        ['2015', 8661000, 1113000, 507000],
+        ['2017', 8916000, 1137100, 519000],
+        ['2019', 9177000, 1141800, 531000],
+        ['2021', 9426000, 1142500, 543000],
+        ['2023', 9648000, 1153900, 554000]
+      ]);
+      var options = {
+        title: 'Population Trend 2013-2023',
+        hAxis: { title: 'Year' },
+        vAxis: { title: 'Population', format: 'short' },
+        colors: ['#d95f02', '#7570b3', '#1b9e77'],
+        pointSize: 5
+      };
+      new google.visualization.LineChart(document.getElementById('line_div')).draw(data, options);
+    }
+
+    // Task 3: column chart (vertical), each column a different colour via the 'style' role
+    function drawColumn() {
+      var data = google.visualization.arrayToDataTable([
+        ['Month', 'Sales (in GBP)', { role: 'style' }],
+        ['Jan', 12000, '#e6194b'],
+        ['Feb', 15000, '#3cb44b'],
+        ['Mar', 18000, '#ffe119'],
+        ['Apr', 14000, '#4363d8'],
+        ['May', 21000, '#f58231'],
+        ['Jun', 23000, '#911eb4'],
+        ['Jul', 25000, '#46f0f0'],
+        ['Aug', 22000, '#f032e6'],
+        ['Sep', 19000, '#bcf60c'],
+        ['Oct', 20000, '#fabebe'],
+        ['Nov', 27000, '#008080'],
+        ['Dec', 32000, '#9a6324']
+      ]);
+      var options = {
+        title: 'Monthly Sales in 2023',
+        hAxis: { title: 'Month' },
+        vAxis: { title: 'Sales (in GBP)' },
+        legend: 'none'
+      };
+      new google.visualization.ColumnChart(document.getElementById('column_div')).draw(data, options);
+    }
+  </script>
+
+</body>
+</html>
