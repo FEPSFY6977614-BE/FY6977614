@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<!-- ENG0018 Computer Laboratory - Conference paper webpage (Labs H1 to H4) -->
+<html>
+<head>
+  <title>ENG0018 Conference Paper</title>
+
+  <!-- H1 LO 1.2: University of Surrey banner -->
+  <img src="WebBanner2026.png" alt="University of Surrey" style="width:100%;max-width:900px;">
+
+  <!-- H2 LO 2.2: style for tables -->
+  <style>
+    table {
+      font-family: arial, sans-serif;
+      border-collapse: collapse;
+      width: 30%;
+    }
+    td, th {
+      border: 1px solid #dddddd;
+      text-align: left;
+      padding: 8px;
+    }
+    tr:nth-child(even) {
+      background-color: #dddddd;
+    }
+  </style>
+
+  <style>
+    p.ex1 {
+      margin-left: 250px;
+    }
+    /* article text: readable line length */
+    .article p, .article ul { max-width: 850px; line-height: 1.6; }
+    .figure-credit { font-size: 0.9em; color: #444444; }
+  </style>
+
+  <!-- H2 steps 12-14: responsive viewport + external W3.CSS -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <style>
+    .mySlides {display:none;}
+  </style>
+</head>
+
+<!-- H2 step 15: white background, 50px left margin -->
+<body style="background-color:#FFFFFF;margin-left:50px;">
+
+  <!-- H2 LO 2.1: module name and URN -->
+  <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
+  <h2>Student URN: 6977614</h2>
+
+  <!-- Article title between horizontal rules -->
+  <hr>
+  <h2 style="font-family:calibri;"><b>Conference paper: How Earthquake-Induced Soil Liquefaction Affects Buildings and Infrastructure</b></h2>
+  <hr>
+
+  <!-- H2 LO 2.3: table of contents with anchor links -->
+  <table>
+    <tr>
+      <th><h3>Table of contents</h3></th>
+    </tr>
+    <tr><td><a href="#Abstract">Abstract</a></td></tr>
+    <tr><td><a href="#Introduction">Introduction</a></td></tr>
+    <tr><td><a href="#WhatIs">What is Liquefaction?</a></td></tr>
+    <tr><td><a href="#Effects">Liquefaction effects on buildings and infrastructure</a></td></tr>
+    <tr><td><a href="#Methods">Methods that are used to Reduce the Damage</a></td></tr>
+    <tr><td><a href="#Problems">Problem with these methods</a></td></tr>
+    <tr><td><a href="#Conclusion">Conclusion</a></td></tr>
+    <tr><td><a href="#References">References</a></td></tr>
+    <tr><td><a href="#Presentation">Conference presentation</a></td></tr>
+  </table>
+
+  <hr>
+
+  <div class="article">
+
+  <!-- ===================== ABSTRACT ===================== -->
+  <h3 id="Abstract">Abstract</h3>
+  <p>Soil liquefaction happens during or after earthquakes because the shaking causes loose, wet soil
+  to weaken. This makes the soil act like a liquid, which can damage buildings, bridges, and
+  underground pipes. This article looks at how liquefaction can damage buildings and infrastructure,
+  and how engineers reduce the chance of the damage happening. It uses three real-life examples:
+  Niigata, Japan (1964), Kobe, Japan (1995) and Christchurch, New Zealand (2010&ndash;2011). This article
+  shows that liquefaction can cause buildings to sink or lean to one side. It can also cause the
+  ground to slide sideways, which is known as lateral spreading. Things that are underground, like
+  manholes and pipes, can float upward during liquefaction. To reduce the chance of this happening,
+  engineers test the ground before building. Then they can make loose soil stronger using
+  compaction or grouting. Overall, liquefaction damages buildings because the ground beneath
+  them becomes weak.</p>
+
+  <hr>
+
+  <!-- ===================== INTRODUCTION (counted) ===================== -->
+  <h3 id="Introduction">Introduction</h3>
+  <div id="Introduction_InText">
+  <p>In 1964, there was an earthquake with a magnitude of 7.5 that struck Niigata, Japan. Some of the
+  Kawagishi-cho apartment blocks tilted severely, but the buildings had little damage to their
+  structure. This is because the ground beneath them was weak, which caused the apartments to
+  sink (<a href="#ref-uw">University of Washington, 2000</a>). The reason why the ground got weaker was liquefaction.
+  Liquefaction is when loose, saturated soils lose their shear strength and stiffness, causing the soil
+  to act like quicksand during or after an earthquake (<a href="#ref-adalier">Adalier and Elgamal, 2004</a>). This is a problem
+  for most of the cities that are built near the coast, rivers, and on wet soil. This article will examine
+  how earthquake-induced liquefaction can affect buildings and infrastructure. It first explains what
+  liquefaction is and then describes its effects using examples of real-life cases from Niigata, Kobe,
+  and Christchurch. Finally, there is a discussion about the methods engineers use to reduce the
+  damage.</p>
+  </div>
+
+  <!-- ===================== MAIN BODY PART 1 (counted) ===================== -->
+  <div id="Analysis_InText">
+  <h3 id="WhatIs">What is Liquefaction?</h3>
+  <p>Before an earthquake occurs, the soil grains rest on top of each other, and the small spaces
+  between them, called pores, are filled with water. During earthquake shaking, the loose grains try
+  to move closer together, but the shaking happens too quickly for the water to escape. The trapped
+  water stops the grains from packing together, and its pressure increases. The water pushes the
+  grains apart, so they lose contact with each other and the soil becomes weak. If the water pressure
+  becomes equal to the weight of the soil above, the soil loses its strength completely, and the grains
+  start to float (<a href="#ref-adalier">Adalier and Elgamal, 2004</a>).</p>
+  <p>Silty soils and wet sandy soils have the highest chance of liquefying. Clay has a low chance of
+  liquefying because, when it is wet, it becomes sticky and holds together. If you dig into the ground,
+  at some point the soil becomes full of water; this level is called the water table. When the water
+  table is high, the soil under the buildings is wet. Areas around the sea or rivers have a higher chance
+  of liquefaction because the ground is wet and the soils are loose (<a href="#ref-adalier">Adalier and Elgamal, 2004</a>).</p>
+
+  <h3 id="Effects">Liquefaction effects on buildings and infrastructure</h3>
+  <p>When the soil liquefies, it can no longer support the weight of the building; this can cause the
+  building to sink into the ground. It can also tilt to one side when the other side sinks more. This
+  often does not cause the building to fall (see <a href="#Figure1">Figure 1</a>). Liquefaction can also cause lateral
+  spreading; this is when the ground turns soft and starts to slide sideways away from its original
+  position. As it slides, it pushes things along with it, such as bridge supports and harbour walls. In
+  Kobe, the ground pushed the harbour walls about 1&ndash;4 m towards the water (<a href="#ref-ucdavis">UC Davis, no date</a>; see
+  <a href="#Figure2">Figure 2</a>). In Niigata, the sliding ground moved the piles that supported Showa Bridge, which is
+  thought to have caused the bridge to collapse (<a href="#ref-uw">University of Washington, 2000</a>). Pipes, tanks and
+  manholes that were underground started to float upward. This is because they are lighter than the
+  liquefied soil around them (<a href="#ref-vanballegooy">van Ballegooy et al., 2014</a>). Niigata showed how dangerous liquefaction
+  could be, and that the damage mainly happened where the soil was loose and wet (<a href="#ref-uw">University of
+  Washington, 2000</a>). Kobe showed that strengthening the ground worked, because the strengthened
+  ground had a low chance of liquefying, but the ground around it did liquefy (<a href="#ref-yasuda">Yasuda et al., 1996</a>).</p>
+  </div>
+
+  <!-- ===================== FIGURES (not counted) ===================== -->
+  <p id="Figure1"><b>Figure 1:</b> Kawagishi-cho apartments tilted Niigata 1964 liquefaction</p>
+  <img src="figure1.jpg" alt="Kawagishi-cho apartment blocks tilted by liquefaction, Niigata 1964" style="width:100%;max-width:450px;">
+  <p class="figure-credit">University of Washington (2000) <i>1964 Niigata earthquake, Japan</i> [Photograph]. Available at:
+  <a href="https://depts.washington.edu/liquefy/html/quakes/niigata/niigata.html">https://depts.washington.edu/liquefy/html/quakes/niigata/niigata.html</a> (Accessed: 5/12/2026).</p>
+
+  <p id="Figure2"><b>Figure 2:</b> Kobe 1995 port quay wall lateral spreading liquefaction damage</p>
+  <img src="figure2.jpg" alt="Kobe port quay wall damaged by lateral spreading, 1995" style="width:100%;max-width:450px;">
+  <p class="figure-credit">UC Davis (no date) <i>Liquefaction &amp; Ports: Kobe</i> [Photograph]. Available at:
+  <a href="https://research.engineering.ucdavis.edu/gpa/?p=51">https://research.engineering.ucdavis.edu/gpa/?p=51</a> (Accessed: 6/12/2026).</p>
+
+  <!-- ===================== MAIN BODY PART 2 (counted) ===================== -->
+  <div id="Discussion_InText">
+  <h3 id="Methods">Methods that are used to Reduce the Damage</h3>
+  <p>For the engineers to find out whether an area is at risk of liquefaction, they first check out hazard
+  maps to see which areas are at risk. If the site has a high risk of liquefaction, the engineers test the
+  ground. They follow a procedure that includes the cone penetration test, standard penetration test,
+  and soil samples (<a href="#ref-caltrans">California Department of Transportation, 2020</a>). When the engineers know which
+  area is at risk, they can start to work on making the soil safer by stopping the water pressure from
+  rising during the earthquake. One of the methods that engineers use is compaction. This is when a
+  machine shakes the ground so that the loose grains can settle and pack closer together. Another
+  method that engineers use is grouting. This is when the engineers pump a thick wet mixture into the
+  ground through a pipe. When it goes inside the ground, it forms a lump. They will pour a lot to make
+  the lump bigger. This is because when there is a large lump underground, it pushes the soil closer
+  together. There will be less chance of liquefaction because the soil is packed tighter (<a href="#ref-andrus">Andrus and
+  Chung, 1995</a>). Sometimes it is the best choice just to not build on an area that has a higher chance
+  of liquefaction. For example, after the Christchurch earthquakes, some of the land was so badly
+  damaged that fixing it would have been too expensive. The government called these areas the 'red
+  zone' (<a href="#ref-vanballegooy">van Ballegooy et al., 2014</a>).</p>
+
+  <h3 id="Problems">Problem with these methods</h3>
+  <p>The machines, materials, and engineers are too expensive. It will be difficult to get the machine
+  underground if there is a building on top of the ground. Most of the time these methods do not
+  guarantee 100% safety, they just reduce the chance of liquefaction.</p>
+
+  <h3 id="Conclusion">Conclusion</h3>
+  <p>Earthquake-induced liquefaction affects buildings and infrastructure when loose; wet soil turns
+  into a liquid-like material. As a result, buildings sink and tilt, and the ground can slide sideways.
+  Things that are underground like pipes and manholes, can float up, as seen in Niigata, Kobe and
+  Christchurch. To prevent this, engineers can find out which part of the site has a higher chance of
+  liquefaction, and they can strengthen the area or avoid it if the risk is high. This is important for the
+  future because cities near the coast are growing, and more buildings are being built on reclaimed
+  land, where the soil is loose and full of water.</p>
+  </div>
+
+  <hr>
+
+  <!-- ===================== REFERENCES (H2 LO 2.4: hyperlinks) ===================== -->
+  <h3 id="References">References</h3>
+  <p id="ref-adalier">Adalier, K. and Elgamal, A. (2004) 'Mitigation of liquefaction and associated ground
+  deformations by stone columns', <i>Engineering Geology</i>, 72(3&ndash;4), pp. 275&ndash;291. Available at:
+  <a href="https://doi.org/10.1016/j.enggeo.2003.11.001">https://doi.org/10.1016/j.enggeo.2003.11.001</a> (Accessed: 9 November 2026).</p>
+  <p id="ref-andrus">Andrus, R.D. and Chung, R.M. (1995) <i>Ground improvement techniques for liquefaction
+  remediation near existing lifelines</i>. NISTIR 5714. Gaithersburg, MD: National Institute of
+  Standards and Technology. Available at:
+  <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir5714.pdf">https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir5714.pdf</a> (Accessed: 6 November 2026).</p>
+  <p id="ref-caltrans">California Department of Transportation (2020) <i>Geotechnical manual: liquefaction
+  evaluation</i>. Available at:
+  <a href="https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/geotechnical-services/202001-gmliquefactionevaluation-a11y.pdf">https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/geotechnical-services/202001-gmliquefactionevaluation-a11y.pdf</a> (Accessed: 15 November 2026).</p>
+  <p id="ref-stamatakos">Stamatakos, J. (2018) 'Liquefaction consortium to improve earthquake models',
+  <i>Technology Today</i>, Spring. San Antonio, TX: Southwest Research Institute [Image]. Available at:
+  <a href="https://www.swri.org/newsroom/technology-today/liquefaction-consortium-improve-earthquake-models">https://www.swri.org/newsroom/technology-today/liquefaction-consortium-improve-earthquake-models</a> (Accessed: 4 December 2026).</p>
+  <p id="ref-ucdavis">UC Davis (no date) <i>Liquefaction &amp; ports: Kobe</i> [Photograph]. Available at:
+  <a href="https://research.engineering.ucdavis.edu/gpa/?p=51">https://research.engineering.ucdavis.edu/gpa/?p=51</a> (Accessed: 16 November 2026).</p>
+  <p id="ref-uw">University of Washington (2000) <i>1964 Niigata earthquake, Japan</i>. Available at:
+  <a href="https://depts.washington.edu/liquefy/html/quakes/niigata/niigata.html">https://depts.washington.edu/liquefy/html/quakes/niigata/niigata.html</a> (Accessed: 21 November 2026).</p>
+  <p id="ref-vanballegooy">van Ballegooy, S., Malan, P., Lacrosse, V., Jacka, M.E., Cubrinovski, M., Bray, J.D.,
+  O'Rourke, T.D., Crawford, S.A. and Cowan, H. (2014) 'Assessment of liquefaction-induced
+  land damage for residential Christchurch', <i>Earthquake Spectra</i>, 30(1), pp. 31&ndash;55. Available at:
+  <a href="https://doi.org/10.1193/031813EQS070M">https://doi.org/10.1193/031813EQS070M</a> (Accessed: 22 November 2026).</p>
+  <p id="ref-yasuda">Yasuda, S., Ishihara, K., Harada, K. and Shinkawa, N. (1996) 'Effect of soil
+  improvement on ground subsidence due to liquefaction', <i>Soils and Foundations</i>,
+  36(Special), pp. 99&ndash;107. Available at:
+  <a href="https://www.jstage.jst.go.jp/article/sandf1995/36/Special/36_99/_article">https://www.jstage.jst.go.jp/article/sandf1995/36/Special/36_99/_article</a> (Accessed: 2 December 2026).</p>
+
+  </div>
+
+  <hr>
+
+  <!-- ===================== H4: PRESENTATION ===================== -->
+  <h3 id="Presentation">Conference Presentation: How Earthquake-Induced Soil Liquefaction Affects Buildings and Infrastructure</h3>
+  <!-- the .mp4 you upload must be named exactly Liquefaction presentation.mp4 -->
+  <video src="Liquefaction presentation.mp4" width="800" height="450" controls>
+    Your browser does not support the video tag.
+  </video>
+
+  <hr>
+
+  <!-- ===================== H3 LO 3.4: WORD COUNT ===================== -->
+  <p id="totalWordCount"></p>
+
+  <!-- ===================== H3 LO 3.3: TIME STAMP ===================== -->
+  <div id="last-updated">Loading last update time...</div>
+  <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+    Verify Last Modified Time
+  </button>
+
+  <script>
+    const GITHUB_USERNAME = 'fepsfy6977614-be';
+    const GITHUB_REPO     = 'FY6977614';
+
+    // ---- Time stamp: fetch the latest commit time from the GitHub API ----
+    async function getLastUpdatedTime() {
+      const url = `https://api.github.com/repos/${GITHUB_USERNAME}/${GITHUB_REPO}/commits`;
+      try {
+        const response = await fetch(url, {
+          method: 'GET',
+          headers: { 'Accept': 'application/vnd.github.v3+json' }
+        });
+        if (!response.ok) {
+          throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+        }
+        const commits = await response.json();
+        if (commits && commits.length > 0) {
+          const lastCommitDate = new Date(commits[0].commit.committer.date);
+          document.getElementById('last-updated').innerText =
+            `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+          return true;
+        } else {
+          document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+        }
+      } catch (error) {
+        console.error('Error fetching the last updated time:', error);
+        document.getElementById('last-updated').innerText =
+          'Error fetching update time. Please check the repository details.';
+      }
+      return false;
+    }
+
+    async function verifyLastUpdatedTime() {
+      document.getElementById('last-updated').innerText = 'Verifying...';
+      const ok = await getLastUpdatedTime();
+      if (ok) {
+        alert("Last modified time has been successfully verified from GitHub API.");
+      }
+    }
+
+    // ---- Word count: sections after the Abstract and before the References ----
+    function displayWordCount(sectionId) {
+      const element = document.getElementById(sectionId);
+      if (!element) return 0;
+      return element.textContent.trim().split(/\s+/).filter(w => w.length > 0).length;
+    }
+
+    function displayTotalWordCount() {
+      const IntroductionCount = displayWordCount("Introduction_InText");
+      const AnalysisCount     = displayWordCount("Analysis_InText");
+      const DiscussionCount   = displayWordCount("Discussion_InText");
+      const totalWordCount = IntroductionCount + AnalysisCount + DiscussionCount;
+      document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+    }
+
+    window.addEventListener('load', getLastUpdatedTime);
+    window.addEventListener('load', displayTotalWordCount);
+  </script>
+
+</body>
+</html>
